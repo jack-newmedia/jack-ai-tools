@@ -1,0 +1,10 @@
+{
+  "date": "2026-01-01",
+  "groups": [
+    {"name": "一组", "reads": 85, "shares": 0, "followers": 4, "income": null},
+    {"name": "二组", "reads": 137, "shares": 1, "followers": 3, "income": 0},
+    {"name": "三组", "reads": 96, "shares": 0, "followers": 2, "income": 6.25},
+    {"name": "四组", "reads": 145, "shares": 1, "followers": 5, "income": 12.8}
+  ],
+  "totals": {"reads": 463, "shares": 2, "followers": 14}
+}
