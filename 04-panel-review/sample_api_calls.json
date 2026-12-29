@@ -1,0 +1,18 @@
+{
+  "now": "2026-01-01T15:00:00+08:00",
+  "calls": [
+    {"id": 1, "provider": "gemini", "task": "终审校对", "status": "success", "started_at": "2026-01-01T14:55:00+08:00", "finished_at": "2026-01-01T14:55:03.200+08:00", "duration_ms": 3200},
+    {"id": 2, "provider": "pirten", "task": "整理提纲", "status": "failed", "started_at": "2026-01-01T14:57:00+08:00", "finished_at": "2026-01-01T14:57:01.050+08:00", "duration_ms": 1050},
+    {"id": 3, "provider": "groq", "task": "生成摘要", "status": "running", "started_at": "2026-01-01T14:58:00+08:00", "finished_at": null, "duration_ms": null},
+    {"id": 4, "provider": "zhipu", "task": "核对引文", "status": "running", "started_at": "2026-01-01T14:30:00+08:00"},
+    {"id": 5, "provider": "cloudflare", "task": "段落分类", "status": "running", "started_at": "2026-01-01T14:29:59.999+08:00"},
+    {"id": 6, "provider": "requesty", "task": "标题改写", "status": "success", "started_at": "2026-01-01T14:52:10+08:00", "finished_at": "2026-01-01T14:52:10.850+08:00", "duration_ms": 850},
+    {"id": 7, "provider": "unknown", "task": "摘要分类", "status": "success", "started_at": "2026-01-01T14:00:00+08:00", "finished_at": "2026-01-01T14:00:01+08:00", "duration_ms": 1000},
+    {"id": 8, "provider": "keenable", "task": "索引分组", "status": "queued", "started_at": "2026-01-01T14:42:00+08:00"},
+    {"id": 9, "provider": "requesty", "task": "标题改写", "status": "success", "started_at": "2026-01-01T14:52:10+08:00", "finished_at": "2026-01-01T14:52:10.850+08:00", "duration_ms": 850},
+    {"id": 10, "provider": "agnes", "task": "标注术语", "status": "failed", "started_at": "2026-01-01T14:49:10+08:00", "finished_at": "2026-01-01T14:49:08+08:00", "duration_ms": 2000},
+    {"id": 11, "provider": "deepseek", "task": "重排段落", "status": "success", "started_at": "2026-01-01T14:54:00+08:00", "finished_at": "2026-01-01T14:54:04+08:00", "duration_ms": 1800},
+    {"id": 12, "provider": "gemini", "task": "检查标点", "status": "running", "started_at": "2026-02-30T14:50:00+08:00"},
+    {"id": 13, "provider": "keenable", "task": "汇总昨日稿件", "status": "success", "started_at": "2025-12-31T23:59:59+08:00", "finished_at": "2026-01-01T00:00:01+08:00", "duration_ms": 2000}
+  ]
+}
